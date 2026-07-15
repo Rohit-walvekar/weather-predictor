@@ -1,16 +1,103 @@
-# React + Vite
+# Weather Predictor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Weather Predictor** web application built using **React.js** and the **OpenWeather API**. The application allows users to search for any city and instantly view real-time weather information, including temperature, humidity, weather conditions, minimum and maximum temperature, and feels-like temperature.
 
-Currently, two official plugins are available:
+This project demonstrates my understanding of **React fundamentals, API integration, asynchronous JavaScript, state management, and responsive UI development**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Search weather by city name
+- Real-time temperature information
+- Displays humidity level
+- Dynamic weather condition icons
+- Minimum and maximum temperature
+- Feels-like temperature
+- Weather description
+- Fast API-based weather updates
+- Responsive design for desktop and mobile devices
+- Gracefully handles invalid city names
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- OpenWeather API
+- Fetch API
+
+---
+
+## Live Demo
+
+**Live Website:**  
+https://findweatherreact.netlify.app
+
+---
+
+## How to Use
+
+1. Open the application.
+2. Enter the name of any city.
+3. Click the **Search** button.
+4. Instantly view the latest weather information.
+
+---
+
+## Project Structure
+
+```text
+weather-predictor/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── ...
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## What I Learned
+
+While building this project, I gained practical experience with:
+
+- React Functional Components
+- React Hooks (`useState`)
+- Fetch API
+- REST API Integration
+- JSON Data Handling
+- Conditional Rendering
+- State Management
+- Error Handling
+- Responsive UI Design
+
+---
+
+## Future Improvements
+
+- Detect current location automatically
+- 5-Day Weather Forecast
+- Save recent searches
+- Favorite cities
+- Celsius/Fahrenheit toggle
+- Dark and Light Mode
+- Air Quality Index (AQI)
+- Sunrise and Sunset timings
+
+---
+
+## Author
+
+**Rohit Walvekar**
+
+- Portfolio: https://portfolio-rohitwalvekar.netlify.app
