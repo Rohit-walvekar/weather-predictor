@@ -1,4 +1,4 @@
-# Weather Predictor
+# Weather Predictor : Web Application
 
 A modern and responsive **Weather Predictor** web application built using **React.js** and the **OpenWeather API**. The application allows users to search for any city and instantly view real-time weather information, including temperature, humidity, weather conditions, minimum and maximum temperature, and feels-like temperature.
 
